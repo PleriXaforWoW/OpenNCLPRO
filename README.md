@@ -1,4 +1,6 @@
 # OpenNCLPRO
+<img width="449" height="452" alt="image" src="https://github.com/user-attachments/assets/0ca55f56-cbd3-49e7-892f-c69c2e0f7041" />
+
 NCL的·非开源原dev续作
 由GPT开裂<img width="828" height="904" alt="32ad998ec13d7aed3f48616448fb2fcd" src="https://github.com/user-attachments/assets/baa16039-6a62-4612-ad35-329c7c687e35" />
 貌似911q2不懂物价<img width="567" height="484" alt="0b1669bfa3f2cc62b1427a6f4fee10f9" src="https://github.com/user-attachments/assets/efc4a6c5-9914-44ac-a23d-6f55475ef0df" />
